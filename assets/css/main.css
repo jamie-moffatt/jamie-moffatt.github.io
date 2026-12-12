@@ -1,6 +1,30 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    color: #1f2933;
+}
+
 .header {
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
+}
+
+.links {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+}
+
+.links a {
+    display: inline-flex;
+    padding: 10px 16px;
+    border: 1px solid #d6dde5;
+    border-radius: 10px;
 }
