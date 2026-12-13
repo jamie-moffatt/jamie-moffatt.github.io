@@ -40,3 +40,54 @@ body {
     border-radius: 10px;
     text-decoration: none;
 }
+
+
+
+.title {
+    width: 100%;
+    cursor: pointer;
+    background: red;
+    text-align: center;
+}
+
+.panel {
+    text-align: left;
+    background: yellow;
+    display: none;
+}
+
+
+/* Accordion */
+
+
+.accordion details {
+    border-top: 1px solid #dfe4ea;
+}
+
+.accordion details:last-child {
+    border-bottom: 1px solid #dfe4ea;
+}
+
+.accordion summary {
+    cursor: pointer;
+    list-style: none;
+    padding: 18px 4px;
+    transition: background-color 0.5s ease;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+.accordion summary:hover {
+    background-color: #e8f0fe;
+}
+
+
+.accordion summary::-webkit-details-marker {
+    display: none;
+}
+
+
+.accordion details p {
+    margin: 0;
+    padding: 20px 4px;
+}
