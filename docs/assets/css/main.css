@@ -17,6 +17,11 @@ body {
     text-align: center;
     padding: 2dvh;
     background-color: gainsboro;
+    gap: 4px;
+}
+
+.header h1 {
+    margin: 0;
 }
 
 .header img {
