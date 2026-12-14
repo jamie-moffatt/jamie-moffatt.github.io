@@ -3,8 +3,8 @@
 }
 
 body {
-    margin: auto;
-    max-width: 800px;
+    margin: 0 auto;
+    max-width: 960px;
     min-height: 100vh;
     color: #1f2933;
     font-family: 'Verdana', 'comic sans ms', 'serif';
@@ -19,15 +19,16 @@ body {
     padding: 2dvh;
     background-color: gainsboro;
     gap: 4px;
+
 }
 
 .header h1 {
-    margin: 0;
+    margin: 0px;
 }
 
-.header img {
+.profile-image {
     height: 25dvh;
-    border: 2px solid #d6dde5;
+    border: 1px solid white;
     border-radius: 50%;
     object-fit: cover;
 }
@@ -40,31 +41,19 @@ body {
 }
 
 .links a {
-    display: inline-flex;
+    display: flex;
     padding: 10px 16px;
     border: 1px solid #3e4144;
     border-radius: 10px;
-    text-decoration: none;
+    box-shadow: 2px 2px grey;
 }
 
-
-
-.title {
-    width: 100%;
-    cursor: pointer;
-    background: red;
-    text-align: center;
+.links img {
+    height: 32px;
+    width: 32px;
 }
-
-.panel {
-    text-align: left;
-    background: yellow;
-    display: none;
-}
-
 
 /* Accordion */
-
 
 .accordion details {
     border-top: 1px solid #dfe4ea;
@@ -90,6 +79,16 @@ body {
 
 .accordion summary::-webkit-details-marker {
     display: none;
+}
+
+.accordion summary::after {
+    content: "+";
+    position: absolute;
+    right: 20px;
+}
+
+.accordion details[open] summary::after {
+    content: "−";
 }
 
 
