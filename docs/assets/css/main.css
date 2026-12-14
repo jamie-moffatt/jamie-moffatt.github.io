@@ -17,7 +17,7 @@ body {
     justify-content: center;
     text-align: center;
     padding: 2dvh;
-    background-color: gainsboro;
+    background-color: #F1E3D3;
     gap: 4px;
 
 }
@@ -26,9 +26,13 @@ body {
     margin: 0px;
 }
 
+h1, h2, h3, summary {
+    color: #432343
+}
+
 .profile-image {
     height: 25dvh;
-    border: 1px solid white;
+    border: 1px solid #432343;
     border-radius: 50%;
     object-fit: cover;
 }
@@ -43,7 +47,7 @@ body {
 .links a {
     display: flex;
     padding: 10px 16px;
-    border: 1px solid #3e4144;
+    border: 1px solid #432343;
     border-radius: 10px;
     box-shadow: 3px 3px grey;
 }
@@ -81,7 +85,6 @@ body {
 .accordion summary:hover {
     background-color: #e8f0fe;
 }
-
 
 .accordion summary::-webkit-details-marker {
     display: none;
