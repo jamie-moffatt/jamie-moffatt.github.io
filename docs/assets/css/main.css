@@ -74,6 +74,8 @@ body {
     transition: background-color 0.2s ease;
     font-size: 1.2rem;
     font-weight: bold;
+    display: flex;
+    justify-content: space-between;
 }
 
 .accordion summary:hover {
@@ -87,8 +89,6 @@ body {
 
 .accordion summary::after {
     content: "+";
-    position: absolute;
-    right: 20px;
 }
 
 .accordion details[open] summary::after {
